@@ -1,5 +1,5 @@
 // --- 配置您的試算表資訊 ---
-const SPREADSHEET_ID = '1nemYcOin9E3LL6nbDEqAZgDqBNzzvZPaHikAwmwVtY8'; 
+const SPREADSHEET_ID = '1753UK7LDkZQnhGp2Ph8b4RQi5p1QQVOH9gciz-lZDzo'; 
 const API_KEY = 'AIzaSyAJy0XHM_SkQqrWVhvFUtWPZSxd3fkpMcM'; 
 const SHEET_NAME = 'Sheet1'; // 請確認您的工作表名稱
 // 我們需要讀取 J2 (標題) 和 B2 開始的資料
@@ -145,3 +145,4 @@ function extractVideoId(url) {
 window.onload = function() {
     gapi.load('client', initClient);
 };
+
