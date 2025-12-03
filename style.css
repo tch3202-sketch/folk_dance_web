@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+.page-content {
+    display: none; /* 預設隱藏所有頁面 */
+}
+
+.page-content.active {
+    display: block; /* 顯示目前作用中的頁面 */
+}
+
+.video-container iframe {
+    width: 560px;
+    height: 315px;
+    max-width: 100%;
+}
+
+.pagination button {
+    margin: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.pagination button.active {
+    background-color: #007bff;
+    color: white;
+}
+
+.dance-item {
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+}
